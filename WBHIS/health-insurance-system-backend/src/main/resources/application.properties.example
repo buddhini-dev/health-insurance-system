@@ -1,0 +1,19 @@
+# Copy this file to application.properties and fill in your local values.
+# Do NOT commit the real application.properties file with secrets.
+
+# SQL Server Database Connection Settings
+spring.datasource.url=jdbc:sqlserver://localhost:1433;databaseName=HealthInsuranceDB;encrypt=true;trustServerCertificate=true;
+spring.datasource.username=your_database_username
+spring.datasource.password=your_database_password
+spring.datasource.driver-class-name=com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+# JPA Settings
+spring.jpa.hibernate.ddl-auto=validate
+spring.jpa.show-sql=true
+spring.jpa.hibernate.naming.physical-strategy=org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+
+# Server Port
+server.port=8080
+
+# Stripe Template Value
+stripe.secret.key=sk_test_YOUR_STRIPE_TEST_KEY

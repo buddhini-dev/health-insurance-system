@@ -1,0 +1,11 @@
+# General sensitive and environment-specific files
+*.env
+*.env.*
+*.secret
+*.key
+*.pem
+*.p12
+*.jks
+
+# Ignore local backend config containing credentials
+health-insurance-system-backend/src/main/resources/application.properties
